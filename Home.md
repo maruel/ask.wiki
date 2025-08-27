@@ -1,1 +1,3 @@
-Welcome to the ask wiki!
+# Examples
+
+![dog.jpg](dog.jpg)
