@@ -1,5 +1,12 @@
 # Examples
 
+Screen recording:
+
+![ask.gif](ask.gif)
+
+Done with: asciinema rec + agg
+
+
 ```bash
 ask -p togetherai -m black-forest-labs/FLUX.1-schnell-Free \
     "Cartoon of a dog on the beach"
